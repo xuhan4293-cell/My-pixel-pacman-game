@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>像素吃豆人 - Pixel Pacman</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="game-header">
+            <h1>🟡 像素吃豆人</h1>
+            <div class="game-stats">
+                <div class="stat">
+                    <span class="label">得分:</span>
+                    <span id="score">0</span>
+                </div>
+                <div class="stat">
+                    <span class="label">最高分:</span>
+                    <span id="highScore">0</span>
+                </div>
+                <div class="stat">
+                    <span class="label">关卡:</span>
+                    <span id="level">1</span>
+                </div>
+                <div class="stat">
+                    <span class="label">生命:</span>
+                    <span id="lives">❤️❤️❤️</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="game-board">
+            <canvas id="gameCanvas" width="608" height="672"></canvas>
+            <div id="gameOverlay" class="game-overlay">
+                <div class="overlay-content">
+                    <h2 id="overlayTitle">像素吃豆人</h2>
+                    <p id="overlayMessage">使用方向键控制移动</p>
+                    <button id="startBtn" class="pixel-btn">开始游戏</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="game-controls">
+            <div class="control-info">
+                <p><strong>操作说明:</strong></p>
+                <p>↑ ↓ ← → 方向键控制移动</p>
+                <p>空格键暂停/继续</p>
+                <p>R键重新开始</p>
+            </div>
+            <div class="control-buttons">
+                <button id="pauseBtn" class="pixel-btn">暂停</button>
+                <button id="restartBtn" class="pixel-btn">重新开始</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/game.js"></script>
+</body>
+</html>
